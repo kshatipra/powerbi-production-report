@@ -1,0 +1,2 @@
+batch,day,line,shift,product,tested,failed,reason
+B99999,2026-05-04,Line A,early,P100,100,130,more failed than tested

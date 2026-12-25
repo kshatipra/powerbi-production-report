@@ -1,0 +1,23 @@
+// The measures for the report. In Power BI Desktop: Modeling > New measure, one at a time.
+
+Tested = SUM ( fact_batches[tested] )
+
+Failed = SUM ( fact_batches[failed] )
+
+// Not the average of the pass rates of all batches: a small batch would count as much as a big one.
+Pass Rate = DIVIDE ( [Tested] - [Failed], [Tested] )
+
+Pass Rate Previous Month = CALCULATE ( [Pass Rate], DATEADD ( dim_date[date], -1, MONTH ) )
+
+// Shown in percentage points. Empty for the first month, because there is nothing to compare with.
+Pass Rate Change =
+IF (
+    NOT ISBLANK ( [Pass Rate] ) && NOT ISBLANK ( [Pass Rate Previous Month] ),
+    [Pass Rate] - [Pass Rate Previous Month]
+)
+
+Defects = SUM ( fact_defects[units] )
+
+// Which part of all defects is this one? ALL removes only the filter on the defect,
+// so the filters on line, month and product still work.
+Share of Defects = DIVIDE ( [Defects], CALCULATE ( [Defects], ALL ( dim_defect ) ) )

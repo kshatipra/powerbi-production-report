@@ -1,0 +1,2204 @@
+batch,defect,units
+B00001,Solder joint,1
+B00002,Solder joint,4
+B00002,Wrong part,2
+B00002,Scratch,2
+B00003,Solder joint,5
+B00004,Solder joint,4
+B00004,Wrong part,1
+B00004,Loose cable,1
+B00005,Solder joint,1
+B00005,No power,2
+B00006,Solder joint,3
+B00006,No power,1
+B00006,Loose cable,2
+B00007,Solder joint,1
+B00007,Wrong part,2
+B00008,Wrong part,1
+B00008,Scratch,1
+B00009,Solder joint,1
+B00009,Wrong part,2
+B00009,Loose cable,1
+B00010,Solder joint,4
+B00010,Wrong part,1
+B00010,No power,2
+B00010,Loose cable,1
+B00011,Solder joint,2
+B00011,Wrong part,3
+B00011,Scratch,1
+B00011,Loose cable,1
+B00012,Solder joint,1
+B00012,No power,1
+B00013,Solder joint,1
+B00013,Wrong part,1
+B00013,No power,2
+B00014,Solder joint,1
+B00015,Solder joint,5
+B00015,Wrong part,1
+B00016,Solder joint,1
+B00016,Wrong part,3
+B00016,Scratch,1
+B00016,Loose cable,1
+B00017,Solder joint,4
+B00017,Wrong part,2
+B00017,No power,3
+B00017,Loose cable,1
+B00018,Solder joint,4
+B00018,Wrong part,2
+B00018,Loose cable,1
+B00019,Wrong part,3
+B00019,Scratch,1
+B00020,Solder joint,1
+B00020,Wrong part,1
+B00020,Scratch,1
+B00020,Loose cable,1
+B00021,Solder joint,5
+B00021,Wrong part,1
+B00021,Scratch,2
+B00022,Solder joint,3
+B00022,Scratch,2
+B00022,No power,1
+B00023,Solder joint,5
+B00023,No power,3
+B00024,Solder joint,1
+B00024,Wrong part,1
+B00024,Scratch,2
+B00025,Solder joint,1
+B00025,Wrong part,1
+B00025,Loose cable,1
+B00026,Scratch,1
+B00026,Loose cable,1
+B00027,Solder joint,1
+B00027,Wrong part,1
+B00027,No power,1
+B00027,Loose cable,1
+B00028,Solder joint,5
+B00028,Wrong part,1
+B00028,No power,1
+B00029,Solder joint,4
+B00029,Scratch,1
+B00029,No power,1
+B00029,Loose cable,1
+B00030,Solder joint,2
+B00030,Wrong part,4
+B00030,Scratch,1
+B00030,No power,1
+B00030,Loose cable,1
+B00031,Solder joint,5
+B00032,Solder joint,2
+B00032,Scratch,2
+B00033,Solder joint,4
+B00033,Wrong part,1
+B00033,Scratch,1
+B00033,No power,1
+B00034,Solder joint,4
+B00034,Wrong part,2
+B00034,Scratch,2
+B00035,Solder joint,1
+B00035,Wrong part,1
+B00035,Scratch,1
+B00036,Solder joint,3
+B00036,Wrong part,1
+B00036,Scratch,1
+B00036,No power,1
+B00036,Loose cable,1
+B00038,Solder joint,3
+B00038,Wrong part,1
+B00039,Solder joint,3
+B00039,Wrong part,4
+B00040,Solder joint,5
+B00040,No power,1
+B00040,Loose cable,1
+B00041,Solder joint,3
+B00041,Scratch,1
+B00041,No power,1
+B00042,Solder joint,1
+B00042,No power,1
+B00043,Solder joint,2
+B00043,Wrong part,1
+B00043,Scratch,1
+B00043,Loose cable,1
+B00044,Solder joint,1
+B00044,Scratch,1
+B00045,Solder joint,2
+B00045,Wrong part,3
+B00046,Solder joint,1
+B00046,Wrong part,1
+B00046,Scratch,1
+B00046,No power,2
+B00046,Loose cable,2
+B00047,Solder joint,3
+B00047,Wrong part,2
+B00047,Loose cable,1
+B00048,Solder joint,3
+B00049,Wrong part,2
+B00050,Scratch,1
+B00051,Scratch,2
+B00051,No power,1
+B00052,Wrong part,2
+B00052,Scratch,2
+B00052,Loose cable,1
+B00053,Solder joint,3
+B00053,Wrong part,1
+B00053,Loose cable,1
+B00054,Solder joint,5
+B00054,Scratch,1
+B00054,Loose cable,1
+B00055,Solder joint,2
+B00055,Scratch,1
+B00055,Loose cable,1
+B00056,Solder joint,4
+B00056,Wrong part,1
+B00056,Scratch,1
+B00056,Loose cable,2
+B00057,Solder joint,2
+B00057,Wrong part,1
+B00057,Scratch,1
+B00057,Loose cable,1
+B00058,Solder joint,5
+B00058,No power,1
+B00059,Solder joint,1
+B00059,Wrong part,1
+B00059,Scratch,1
+B00059,No power,2
+B00060,Solder joint,3
+B00061,Solder joint,1
+B00062,Solder joint,1
+B00062,Scratch,1
+B00063,Solder joint,1
+B00063,Wrong part,2
+B00063,Scratch,2
+B00064,Solder joint,1
+B00064,Wrong part,1
+B00064,Scratch,1
+B00064,No power,1
+B00065,Solder joint,3
+B00065,Wrong part,2
+B00065,Scratch,2
+B00065,No power,2
+B00065,Loose cable,1
+B00066,Solder joint,5
+B00066,Scratch,2
+B00066,Loose cable,1
+B00067,Solder joint,2
+B00067,Wrong part,1
+B00067,Scratch,1
+B00068,Solder joint,2
+B00068,Wrong part,2
+B00068,Scratch,1
+B00068,Loose cable,1
+B00069,Solder joint,2
+B00069,Wrong part,2
+B00069,Scratch,1
+B00069,No power,2
+B00070,Solder joint,2
+B00070,Wrong part,1
+B00070,No power,2
+B00070,Loose cable,3
+B00071,Solder joint,1
+B00071,Wrong part,2
+B00071,Scratch,1
+B00072,Wrong part,1
+B00072,Loose cable,1
+B00073,Solder joint,2
+B00073,No power,1
+B00073,Loose cable,1
+B00074,Solder joint,1
+B00074,Wrong part,1
+B00075,Solder joint,5
+B00075,Wrong part,2
+B00075,No power,2
+B00075,Loose cable,1
+B00076,Solder joint,3
+B00076,Wrong part,1
+B00077,Solder joint,1
+B00077,Wrong part,2
+B00077,No power,2
+B00077,Loose cable,1
+B00078,Solder joint,3
+B00078,No power,1
+B00078,Loose cable,1
+B00079,Wrong part,2
+B00079,Loose cable,1
+B00080,Solder joint,1
+B00080,Scratch,1
+B00080,No power,1
+B00081,Solder joint,1
+B00082,Solder joint,4
+B00082,Wrong part,1
+B00082,Scratch,1
+B00082,No power,2
+B00082,Loose cable,1
+B00083,Solder joint,1
+B00083,Wrong part,2
+B00083,Scratch,1
+B00083,No power,1
+B00084,Wrong part,1
+B00084,Scratch,1
+B00084,No power,2
+B00085,Solder joint,4
+B00085,No power,1
+B00086,Solder joint,2
+B00087,Solder joint,6
+B00087,Scratch,1
+B00088,Solder joint,3
+B00088,Wrong part,2
+B00089,Solder joint,2
+B00089,Wrong part,3
+B00089,Scratch,2
+B00089,No power,1
+B00090,Solder joint,2
+B00090,Scratch,1
+B00091,Solder joint,2
+B00091,No power,1
+B00092,Solder joint,3
+B00092,Wrong part,1
+B00092,Scratch,1
+B00093,Solder joint,1
+B00093,Wrong part,1
+B00093,No power,1
+B00093,Loose cable,1
+B00094,Solder joint,3
+B00094,Wrong part,2
+B00094,Scratch,1
+B00094,No power,1
+B00095,Solder joint,1
+B00095,Wrong part,1
+B00095,Scratch,1
+B00096,Solder joint,3
+B00096,Wrong part,3
+B00097,Solder joint,3
+B00097,Scratch,1
+B00097,No power,1
+B00098,Solder joint,2
+B00099,Solder joint,5
+B00099,No power,1
+B00100,Solder joint,4
+B00100,Scratch,2
+B00100,No power,1
+B00101,Wrong part,2
+B00102,Solder joint,1
+B00102,Wrong part,2
+B00102,No power,1
+B00103,Solder joint,3
+B00103,Wrong part,1
+B00103,Scratch,1
+B00104,Solder joint,2
+B00104,Scratch,1
+B00104,No power,1
+B00105,Solder joint,2
+B00105,Wrong part,1
+B00105,No power,1
+B00105,Loose cable,1
+B00106,Solder joint,5
+B00106,Wrong part,1
+B00106,Scratch,1
+B00107,Solder joint,2
+B00107,Scratch,1
+B00107,No power,1
+B00108,Solder joint,3
+B00108,Wrong part,2
+B00108,Loose cable,1
+B00109,Solder joint,1
+B00109,Scratch,1
+B00109,Loose cable,1
+B00110,Solder joint,1
+B00110,Wrong part,2
+B00110,Scratch,1
+B00111,Solder joint,7
+B00111,Wrong part,1
+B00111,Loose cable,3
+B00112,Solder joint,1
+B00112,Wrong part,1
+B00113,Solder joint,1
+B00113,Wrong part,1
+B00114,Solder joint,2
+B00114,Wrong part,1
+B00115,Solder joint,1
+B00115,Scratch,1
+B00116,Solder joint,2
+B00116,Wrong part,1
+B00117,Solder joint,2
+B00117,Wrong part,5
+B00117,No power,1
+B00118,Solder joint,2
+B00118,Wrong part,2
+B00118,No power,1
+B00119,Solder joint,2
+B00119,Scratch,1
+B00119,No power,2
+B00120,Solder joint,2
+B00120,No power,1
+B00121,Solder joint,3
+B00121,Wrong part,1
+B00121,Scratch,1
+B00121,No power,1
+B00122,Solder joint,4
+B00122,Wrong part,1
+B00122,Scratch,1
+B00122,No power,1
+B00123,Solder joint,3
+B00123,Wrong part,1
+B00124,Wrong part,1
+B00124,Scratch,2
+B00125,Solder joint,2
+B00125,No power,2
+B00126,Solder joint,6
+B00127,Scratch,1
+B00127,No power,1
+B00128,Solder joint,1
+B00129,Solder joint,4
+B00129,Loose cable,1
+B00130,Solder joint,1
+B00130,Scratch,1
+B00130,No power,1
+B00131,Solder joint,2
+B00131,Wrong part,2
+B00131,Scratch,1
+B00132,Solder joint,2
+B00132,No power,1
+B00133,Solder joint,3
+B00133,Wrong part,1
+B00133,Scratch,2
+B00133,Loose cable,1
+B00134,Solder joint,1
+B00135,Solder joint,1
+B00135,Wrong part,1
+B00135,No power,3
+B00135,Loose cable,1
+B00136,Solder joint,4
+B00136,Wrong part,1
+B00136,Scratch,1
+B00136,No power,3
+B00136,Loose cable,1
+B00137,Solder joint,1
+B00137,Wrong part,1
+B00138,Wrong part,2
+B00139,Solder joint,1
+B00139,No power,2
+B00139,Loose cable,2
+B00140,Solder joint,4
+B00140,Scratch,2
+B00141,Solder joint,4
+B00141,Wrong part,2
+B00141,Scratch,1
+B00141,No power,1
+B00141,Loose cable,1
+B00142,Solder joint,3
+B00142,Wrong part,1
+B00143,Solder joint,4
+B00143,Wrong part,2
+B00144,Solder joint,3
+B00145,Solder joint,3
+B00145,Scratch,1
+B00146,Solder joint,3
+B00146,Scratch,1
+B00147,Solder joint,4
+B00147,Scratch,1
+B00147,No power,1
+B00147,Loose cable,1
+B00148,Solder joint,1
+B00148,Wrong part,3
+B00148,No power,3
+B00149,Solder joint,1
+B00149,Scratch,1
+B00149,Loose cable,1
+B00150,Solder joint,4
+B00150,Wrong part,1
+B00150,Scratch,1
+B00150,Loose cable,2
+B00151,Solder joint,1
+B00151,Wrong part,1
+B00151,Scratch,2
+B00151,No power,1
+B00152,Wrong part,1
+B00152,Scratch,1
+B00153,Solder joint,3
+B00153,Wrong part,2
+B00153,Scratch,1
+B00153,No power,1
+B00154,Solder joint,2
+B00154,Wrong part,1
+B00154,Loose cable,1
+B00155,Solder joint,1
+B00155,Wrong part,2
+B00156,Solder joint,3
+B00156,Wrong part,1
+B00156,No power,1
+B00156,Loose cable,1
+B00157,Solder joint,2
+B00157,Wrong part,2
+B00157,Scratch,2
+B00157,Loose cable,1
+B00158,Solder joint,2
+B00158,Scratch,1
+B00159,Solder joint,3
+B00159,Wrong part,2
+B00159,Scratch,1
+B00159,No power,1
+B00160,Solder joint,2
+B00160,Scratch,5
+B00161,Solder joint,2
+B00161,Wrong part,1
+B00161,Scratch,2
+B00161,Loose cable,1
+B00162,Solder joint,1
+B00162,Scratch,2
+B00163,Solder joint,3
+B00163,Wrong part,2
+B00163,No power,1
+B00164,Solder joint,1
+B00164,Scratch,1
+B00164,No power,2
+B00164,Loose cable,1
+B00165,Solder joint,3
+B00165,Wrong part,2
+B00165,Scratch,1
+B00165,No power,1
+B00165,Loose cable,1
+B00166,Solder joint,1
+B00166,No power,1
+B00166,Loose cable,1
+B00167,Wrong part,1
+B00167,No power,1
+B00168,Solder joint,2
+B00168,Scratch,1
+B00168,No power,1
+B00169,Solder joint,2
+B00169,Wrong part,3
+B00169,No power,2
+B00170,Wrong part,3
+B00171,Solder joint,5
+B00171,Wrong part,1
+B00171,No power,1
+B00172,Solder joint,4
+B00172,Wrong part,2
+B00172,Scratch,3
+B00172,No power,1
+B00173,Solder joint,3
+B00173,Wrong part,2
+B00173,Scratch,1
+B00173,Loose cable,1
+B00174,Solder joint,2
+B00174,Wrong part,1
+B00174,Scratch,2
+B00174,No power,1
+B00175,Wrong part,3
+B00175,No power,2
+B00176,Solder joint,1
+B00177,Solder joint,1
+B00177,Wrong part,4
+B00177,Scratch,1
+B00178,Solder joint,4
+B00178,Wrong part,1
+B00179,Solder joint,1
+B00179,Wrong part,1
+B00179,Scratch,3
+B00180,Solder joint,1
+B00180,Wrong part,1
+B00180,No power,1
+B00181,Solder joint,1
+B00181,Scratch,1
+B00182,Solder joint,2
+B00183,Wrong part,2
+B00183,Loose cable,1
+B00184,Solder joint,2
+B00184,Wrong part,3
+B00184,No power,1
+B00184,Loose cable,2
+B00185,Solder joint,1
+B00185,Wrong part,1
+B00186,Solder joint,1
+B00186,Wrong part,2
+B00186,Scratch,1
+B00187,Solder joint,3
+B00187,Wrong part,2
+B00187,No power,1
+B00188,Wrong part,1
+B00188,Scratch,2
+B00189,Wrong part,1
+B00189,Scratch,3
+B00190,Solder joint,4
+B00190,Wrong part,1
+B00190,Scratch,2
+B00190,Loose cable,1
+B00191,Wrong part,2
+B00191,Scratch,1
+B00191,No power,2
+B00191,Loose cable,1
+B00192,Solder joint,2
+B00192,Wrong part,2
+B00192,No power,1
+B00192,Loose cable,2
+B00193,Solder joint,1
+B00193,Scratch,1
+B00194,Solder joint,4
+B00195,Solder joint,1
+B00195,Wrong part,4
+B00195,Scratch,1
+B00196,Scratch,1
+B00196,Loose cable,1
+B00197,Wrong part,1
+B00197,Scratch,2
+B00198,Solder joint,3
+B00198,Wrong part,1
+B00199,Solder joint,2
+B00199,Scratch,1
+B00200,Solder joint,2
+B00201,Solder joint,1
+B00201,Wrong part,1
+B00201,Scratch,3
+B00201,No power,1
+B00202,Solder joint,3
+B00202,Loose cable,1
+B00203,Solder joint,3
+B00203,Wrong part,1
+B00203,Scratch,2
+B00204,Solder joint,2
+B00204,Wrong part,1
+B00205,Solder joint,2
+B00206,Solder joint,2
+B00206,Scratch,1
+B00207,Solder joint,1
+B00207,Wrong part,1
+B00207,No power,1
+B00208,Solder joint,2
+B00208,Wrong part,2
+B00208,Scratch,1
+B00208,No power,1
+B00209,Solder joint,1
+B00209,Scratch,3
+B00210,Wrong part,1
+B00210,No power,1
+B00210,Loose cable,1
+B00211,Solder joint,3
+B00212,Solder joint,1
+B00212,Wrong part,1
+B00212,Scratch,1
+B00212,No power,1
+B00212,Loose cable,2
+B00213,Solder joint,4
+B00213,No power,1
+B00214,Solder joint,1
+B00214,Scratch,1
+B00214,Loose cable,1
+B00215,Solder joint,2
+B00215,Wrong part,3
+B00215,Scratch,2
+B00215,No power,1
+B00216,Solder joint,3
+B00216,No power,1
+B00217,Solder joint,1
+B00217,Wrong part,1
+B00218,Solder joint,2
+B00218,Wrong part,1
+B00218,No power,1
+B00219,Solder joint,2
+B00219,Loose cable,1
+B00220,Solder joint,2
+B00220,Wrong part,2
+B00220,Scratch,1
+B00221,Solder joint,2
+B00221,Wrong part,1
+B00222,Solder joint,3
+B00222,Wrong part,3
+B00222,Scratch,2
+B00223,Solder joint,2
+B00223,No power,2
+B00224,Solder joint,2
+B00225,Solder joint,1
+B00225,Wrong part,1
+B00225,Scratch,2
+B00225,No power,2
+B00225,Loose cable,1
+B00226,Solder joint,2
+B00226,Wrong part,2
+B00226,No power,1
+B00226,Loose cable,1
+B00227,Solder joint,2
+B00227,No power,2
+B00228,Solder joint,2
+B00229,Solder joint,6
+B00230,Solder joint,2
+B00230,Wrong part,1
+B00230,No power,1
+B00231,Solder joint,3
+B00231,Wrong part,2
+B00231,Scratch,3
+B00231,Loose cable,1
+B00232,Solder joint,4
+B00232,Wrong part,1
+B00232,Scratch,1
+B00232,No power,1
+B00232,Loose cable,1
+B00233,Solder joint,6
+B00233,Wrong part,2
+B00233,No power,1
+B00234,Solder joint,2
+B00235,Solder joint,4
+B00236,Solder joint,1
+B00236,Wrong part,1
+B00237,Solder joint,5
+B00237,Wrong part,1
+B00238,Solder joint,2
+B00238,Wrong part,5
+B00238,No power,1
+B00239,Solder joint,3
+B00239,Wrong part,1
+B00240,Solder joint,1
+B00240,Wrong part,1
+B00240,Scratch,2
+B00240,No power,1
+B00241,Solder joint,2
+B00241,No power,1
+B00241,Loose cable,1
+B00242,Wrong part,1
+B00242,Loose cable,1
+B00243,Solder joint,2
+B00243,Scratch,1
+B00244,Solder joint,1
+B00244,Scratch,1
+B00245,Solder joint,2
+B00245,Wrong part,1
+B00246,Solder joint,3
+B00246,Scratch,2
+B00246,No power,1
+B00247,Scratch,1
+B00247,No power,1
+B00247,Loose cable,1
+B00248,Solder joint,1
+B00248,Wrong part,2
+B00248,Scratch,1
+B00248,No power,1
+B00248,Loose cable,1
+B00249,Solder joint,2
+B00249,Wrong part,1
+B00249,Scratch,1
+B00249,Loose cable,2
+B00250,Solder joint,1
+B00250,Scratch,1
+B00250,No power,1
+B00250,Loose cable,1
+B00251,Solder joint,1
+B00251,Wrong part,2
+B00252,Solder joint,3
+B00252,Wrong part,1
+B00252,Scratch,1
+B00253,Solder joint,1
+B00253,Wrong part,1
+B00254,Solder joint,2
+B00254,Scratch,1
+B00254,Loose cable,1
+B00255,Solder joint,2
+B00255,Wrong part,2
+B00255,Scratch,1
+B00255,No power,2
+B00256,Solder joint,7
+B00257,Solder joint,2
+B00257,Wrong part,2
+B00257,Scratch,3
+B00257,Loose cable,1
+B00258,Solder joint,3
+B00258,Wrong part,1
+B00258,Scratch,2
+B00259,Solder joint,2
+B00259,Scratch,1
+B00260,Solder joint,3
+B00260,Wrong part,1
+B00261,Solder joint,2
+B00261,Wrong part,2
+B00262,Solder joint,6
+B00262,No power,1
+B00263,Solder joint,3
+B00263,Wrong part,1
+B00263,Scratch,2
+B00263,Loose cable,1
+B00264,Solder joint,2
+B00264,Scratch,1
+B00265,Solder joint,2
+B00265,Wrong part,1
+B00266,Solder joint,1
+B00266,Wrong part,2
+B00266,Scratch,1
+B00266,No power,2
+B00267,Solder joint,3
+B00267,Scratch,1
+B00267,No power,1
+B00268,Solder joint,6
+B00268,No power,3
+B00268,Loose cable,2
+B00269,Solder joint,2
+B00269,No power,1
+B00270,No power,1
+B00271,Solder joint,2
+B00271,Wrong part,1
+B00271,Loose cable,1
+B00272,Solder joint,4
+B00272,Scratch,1
+B00273,Solder joint,3
+B00273,Wrong part,2
+B00273,Scratch,1
+B00273,No power,1
+B00273,Loose cable,2
+B00274,Solder joint,4
+B00274,No power,1
+B00275,Solder joint,2
+B00275,Loose cable,1
+B00276,Solder joint,3
+B00276,Wrong part,1
+B00276,Scratch,2
+B00277,Solder joint,3
+B00277,Wrong part,1
+B00277,Scratch,1
+B00277,No power,2
+B00278,Solder joint,2
+B00278,Scratch,1
+B00279,Solder joint,1
+B00279,No power,1
+B00280,Solder joint,2
+B00280,Scratch,1
+B00280,No power,1
+B00280,Loose cable,1
+B00281,Solder joint,5
+B00281,Wrong part,1
+B00281,Scratch,1
+B00282,Solder joint,6
+B00282,Wrong part,1
+B00282,Scratch,1
+B00282,No power,1
+B00282,Loose cable,3
+B00283,Solder joint,1
+B00283,Wrong part,2
+B00283,Scratch,2
+B00284,Solder joint,2
+B00284,No power,1
+B00284,Loose cable,1
+B00285,Solder joint,2
+B00285,Wrong part,1
+B00285,Scratch,1
+B00285,No power,1
+B00286,Solder joint,8
+B00286,Loose cable,1
+B00287,Solder joint,4
+B00287,Wrong part,3
+B00287,Loose cable,1
+B00288,Wrong part,1
+B00288,No power,1
+B00288,Loose cable,1
+B00289,Solder joint,5
+B00289,No power,1
+B00289,Loose cable,1
+B00290,Solder joint,5
+B00290,No power,2
+B00290,Loose cable,1
+B00291,Solder joint,3
+B00291,No power,1
+B00292,Solder joint,6
+B00292,No power,4
+B00292,Loose cable,2
+B00293,Wrong part,1
+B00293,No power,1
+B00294,Solder joint,3
+B00294,Wrong part,1
+B00294,No power,1
+B00295,Solder joint,2
+B00296,Solder joint,1
+B00296,Wrong part,1
+B00296,No power,2
+B00297,Solder joint,2
+B00297,No power,1
+B00298,Solder joint,4
+B00298,Wrong part,1
+B00298,No power,1
+B00299,Solder joint,3
+B00299,Wrong part,1
+B00299,Scratch,1
+B00300,Solder joint,1
+B00300,Scratch,1
+B00301,Solder joint,1
+B00301,Wrong part,1
+B00301,Scratch,1
+B00301,No power,2
+B00302,Solder joint,2
+B00302,Wrong part,2
+B00302,Scratch,1
+B00302,No power,1
+B00303,Scratch,1
+B00303,Loose cable,1
+B00304,Solder joint,3
+B00304,Wrong part,3
+B00304,Scratch,2
+B00304,No power,3
+B00304,Loose cable,1
+B00305,Solder joint,3
+B00305,Wrong part,3
+B00306,Solder joint,1
+B00306,No power,1
+B00307,Solder joint,3
+B00308,Solder joint,2
+B00309,Solder joint,1
+B00309,Scratch,1
+B00310,Solder joint,3
+B00311,Scratch,1
+B00311,No power,1
+B00311,Loose cable,1
+B00312,Solder joint,3
+B00312,No power,1
+B00313,Solder joint,4
+B00313,Wrong part,2
+B00313,No power,1
+B00314,Solder joint,1
+B00315,Solder joint,2
+B00315,Wrong part,1
+B00315,Scratch,2
+B00315,No power,2
+B00316,Wrong part,2
+B00316,Scratch,1
+B00317,Solder joint,1
+B00317,Wrong part,2
+B00317,No power,2
+B00318,Solder joint,1
+B00318,Wrong part,2
+B00318,No power,1
+B00318,Loose cable,1
+B00319,Solder joint,2
+B00319,No power,1
+B00320,Wrong part,1
+B00321,Solder joint,3
+B00321,Scratch,2
+B00321,Loose cable,1
+B00322,Solder joint,3
+B00322,Wrong part,1
+B00322,Scratch,1
+B00323,Solder joint,4
+B00323,No power,1
+B00324,Solder joint,4
+B00324,Wrong part,1
+B00325,Solder joint,1
+B00325,Wrong part,1
+B00325,Scratch,1
+B00325,No power,1
+B00326,Wrong part,2
+B00326,Scratch,1
+B00326,No power,1
+B00326,Loose cable,1
+B00327,Solder joint,3
+B00327,Wrong part,1
+B00327,Scratch,1
+B00327,Loose cable,1
+B00328,Scratch,2
+B00328,No power,3
+B00329,Solder joint,4
+B00329,Scratch,2
+B00330,Solder joint,3
+B00330,Wrong part,1
+B00330,No power,1
+B00330,Loose cable,1
+B00331,Solder joint,4
+B00331,Scratch,1
+B00332,Solder joint,4
+B00332,Wrong part,2
+B00332,No power,1
+B00333,Solder joint,2
+B00333,Wrong part,2
+B00333,Scratch,1
+B00334,Solder joint,1
+B00334,Wrong part,1
+B00334,No power,1
+B00335,No power,1
+B00335,Loose cable,2
+B00336,Solder joint,3
+B00336,Wrong part,1
+B00336,Scratch,1
+B00336,No power,1
+B00337,Solder joint,1
+B00337,Scratch,1
+B00337,No power,1
+B00337,Loose cable,1
+B00338,Solder joint,3
+B00338,Wrong part,2
+B00339,Solder joint,3
+B00339,Wrong part,3
+B00339,Scratch,1
+B00339,Loose cable,2
+B00340,Solder joint,2
+B00340,Wrong part,4
+B00340,Scratch,1
+B00340,No power,1
+B00340,Loose cable,2
+B00341,Solder joint,3
+B00341,Wrong part,1
+B00341,Scratch,3
+B00341,No power,2
+B00341,Loose cable,1
+B00342,Solder joint,4
+B00342,Wrong part,1
+B00342,Scratch,3
+B00342,No power,1
+B00343,Solder joint,1
+B00343,No power,1
+B00344,Scratch,1
+B00345,No power,1
+B00346,Solder joint,1
+B00346,Wrong part,1
+B00346,Scratch,2
+B00347,Solder joint,1
+B00347,Wrong part,1
+B00347,Scratch,1
+B00347,Loose cable,1
+B00348,Solder joint,3
+B00348,Wrong part,2
+B00348,Scratch,1
+B00348,Loose cable,1
+B00349,Solder joint,1
+B00349,Wrong part,2
+B00349,Loose cable,2
+B00350,Solder joint,3
+B00351,Solder joint,1
+B00351,Wrong part,1
+B00351,Scratch,2
+B00351,No power,1
+B00352,Solder joint,3
+B00352,Wrong part,1
+B00352,Scratch,1
+B00352,No power,1
+B00353,Solder joint,4
+B00354,Solder joint,1
+B00355,Solder joint,2
+B00355,Scratch,1
+B00356,Solder joint,1
+B00356,Wrong part,1
+B00356,Loose cable,1
+B00357,Solder joint,2
+B00357,Wrong part,2
+B00357,Loose cable,2
+B00358,Solder joint,1
+B00358,Wrong part,2
+B00359,Solder joint,2
+B00359,Loose cable,2
+B00360,Solder joint,4
+B00360,Wrong part,1
+B00361,Solder joint,1
+B00361,Wrong part,1
+B00361,Loose cable,1
+B00363,Solder joint,2
+B00363,Wrong part,1
+B00363,Scratch,1
+B00363,No power,4
+B00364,Solder joint,1
+B00364,Wrong part,1
+B00364,Scratch,1
+B00364,Loose cable,1
+B00365,Solder joint,2
+B00365,Scratch,1
+B00366,Solder joint,2
+B00367,Wrong part,2
+B00367,Scratch,1
+B00367,No power,2
+B00368,Solder joint,4
+B00368,Scratch,2
+B00368,No power,1
+B00369,Solder joint,3
+B00369,Scratch,1
+B00370,Solder joint,4
+B00370,Loose cable,2
+B00371,Solder joint,2
+B00371,Wrong part,1
+B00371,Scratch,3
+B00371,No power,1
+B00372,Solder joint,3
+B00372,Scratch,1
+B00372,No power,1
+B00373,Loose cable,1
+B00374,Solder joint,2
+B00374,Wrong part,1
+B00374,Scratch,1
+B00375,Solder joint,4
+B00375,Wrong part,4
+B00375,Scratch,1
+B00375,No power,2
+B00376,Solder joint,2
+B00376,Wrong part,1
+B00376,Scratch,1
+B00376,No power,1
+B00377,Solder joint,3
+B00377,Wrong part,1
+B00377,Scratch,1
+B00378,Solder joint,4
+B00378,Wrong part,2
+B00378,No power,1
+B00379,Solder joint,1
+B00379,Wrong part,2
+B00379,Loose cable,2
+B00380,Solder joint,2
+B00380,Wrong part,3
+B00381,Solder joint,4
+B00381,Scratch,1
+B00382,Solder joint,2
+B00382,Scratch,1
+B00382,No power,2
+B00383,Solder joint,4
+B00383,Wrong part,1
+B00383,Scratch,2
+B00383,Loose cable,1
+B00384,Solder joint,3
+B00384,Wrong part,1
+B00384,No power,2
+B00384,Loose cable,1
+B00385,Solder joint,3
+B00385,Wrong part,1
+B00385,Scratch,1
+B00385,No power,2
+B00386,Scratch,1
+B00386,Loose cable,1
+B00387,Solder joint,8
+B00387,Wrong part,3
+B00387,Scratch,3
+B00387,No power,2
+B00387,Loose cable,1
+B00388,Solder joint,7
+B00388,Wrong part,5
+B00388,Loose cable,1
+B00389,Solder joint,1
+B00389,Wrong part,1
+B00389,No power,1
+B00390,Solder joint,3
+B00390,Wrong part,1
+B00390,Scratch,1
+B00390,No power,1
+B00390,Loose cable,1
+B00391,Solder joint,2
+B00392,Solder joint,2
+B00392,No power,1
+B00392,Loose cable,1
+B00393,Solder joint,9
+B00393,Wrong part,1
+B00393,Scratch,1
+B00393,Loose cable,1
+B00394,Solder joint,11
+B00394,Wrong part,6
+B00394,Scratch,2
+B00394,No power,1
+B00394,Loose cable,1
+B00395,Solder joint,1
+B00395,Wrong part,1
+B00396,Solder joint,2
+B00396,Loose cable,1
+B00397,Solder joint,4
+B00397,No power,1
+B00398,Solder joint,3
+B00398,Wrong part,2
+B00398,Scratch,2
+B00399,Solder joint,11
+B00399,Wrong part,2
+B00399,Scratch,4
+B00399,Loose cable,3
+B00400,Solder joint,6
+B00400,Wrong part,1
+B00400,Scratch,1
+B00400,No power,2
+B00400,Loose cable,2
+B00401,Solder joint,1
+B00401,Wrong part,1
+B00401,Scratch,2
+B00402,Solder joint,2
+B00402,Wrong part,2
+B00402,Scratch,1
+B00402,No power,1
+B00403,Wrong part,2
+B00403,Scratch,1
+B00404,Solder joint,1
+B00404,Wrong part,1
+B00404,Scratch,2
+B00405,Solder joint,5
+B00405,Wrong part,3
+B00405,Scratch,2
+B00405,No power,2
+B00405,Loose cable,1
+B00406,Solder joint,4
+B00406,Wrong part,6
+B00406,Scratch,4
+B00406,No power,2
+B00406,Loose cable,1
+B00407,Solder joint,2
+B00407,Wrong part,2
+B00407,Scratch,1
+B00407,No power,2
+B00408,Solder joint,6
+B00408,Wrong part,3
+B00408,Scratch,1
+B00408,No power,2
+B00409,Scratch,1
+B00409,No power,1
+B00409,Loose cable,1
+B00410,Solder joint,4
+B00410,No power,1
+B00411,Solder joint,3
+B00411,Wrong part,3
+B00411,No power,3
+B00411,Loose cable,1
+B00412,Solder joint,6
+B00412,Wrong part,2
+B00412,Scratch,2
+B00412,Loose cable,1
+B00413,Solder joint,6
+B00413,Wrong part,5
+B00413,Loose cable,1
+B00414,Wrong part,2
+B00414,Scratch,1
+B00414,No power,2
+B00415,Solder joint,3
+B00415,Wrong part,1
+B00415,Loose cable,1
+B00416,Solder joint,4
+B00417,Solder joint,9
+B00417,Wrong part,3
+B00417,Scratch,2
+B00417,No power,2
+B00418,Solder joint,6
+B00418,Wrong part,6
+B00418,Scratch,3
+B00418,No power,2
+B00418,Loose cable,1
+B00419,Solder joint,2
+B00419,Wrong part,1
+B00419,Scratch,2
+B00419,No power,1
+B00419,Loose cable,1
+B00420,Solder joint,2
+B00420,Wrong part,2
+B00420,Scratch,1
+B00420,Loose cable,1
+B00421,Loose cable,1
+B00422,Solder joint,2
+B00422,Wrong part,1
+B00422,Scratch,1
+B00423,Solder joint,11
+B00423,Wrong part,3
+B00423,Scratch,3
+B00423,No power,4
+B00424,Solder joint,5
+B00424,Wrong part,5
+B00424,Scratch,1
+B00424,No power,3
+B00424,Loose cable,3
+B00425,No power,1
+B00426,Solder joint,3
+B00426,Wrong part,2
+B00426,Scratch,1
+B00426,No power,2
+B00427,Solder joint,2
+B00427,No power,1
+B00427,Loose cable,1
+B00428,Wrong part,1
+B00428,Loose cable,1
+B00429,Solder joint,9
+B00429,Wrong part,3
+B00429,Scratch,2
+B00429,No power,2
+B00430,Solder joint,5
+B00430,Wrong part,1
+B00430,Scratch,1
+B00430,No power,4
+B00431,Solder joint,2
+B00431,Wrong part,3
+B00432,Solder joint,4
+B00432,Wrong part,1
+B00432,Scratch,1
+B00432,No power,1
+B00433,Solder joint,1
+B00433,Wrong part,1
+B00434,Solder joint,3
+B00434,Wrong part,2
+B00434,Scratch,1
+B00435,Solder joint,7
+B00435,Wrong part,5
+B00435,Scratch,2
+B00435,No power,1
+B00435,Loose cable,2
+B00436,Solder joint,6
+B00436,Wrong part,2
+B00436,Scratch,4
+B00436,No power,6
+B00436,Loose cable,1
+B00437,Solder joint,1
+B00437,Wrong part,1
+B00437,No power,2
+B00438,Solder joint,3
+B00438,Wrong part,2
+B00438,Loose cable,1
+B00439,Solder joint,1
+B00440,Scratch,1
+B00440,No power,1
+B00441,Solder joint,9
+B00441,Wrong part,3
+B00441,Scratch,5
+B00441,No power,4
+B00442,Solder joint,11
+B00442,Wrong part,5
+B00442,Scratch,4
+B00442,No power,1
+B00443,Scratch,2
+B00443,No power,2
+B00444,Solder joint,3
+B00444,Wrong part,1
+B00444,Scratch,1
+B00445,Solder joint,3
+B00445,Wrong part,1
+B00446,Solder joint,2
+B00446,No power,1
+B00446,Loose cable,1
+B00447,Solder joint,11
+B00447,Wrong part,2
+B00447,Scratch,3
+B00447,No power,1
+B00447,Loose cable,2
+B00448,Solder joint,7
+B00448,Wrong part,3
+B00448,Scratch,6
+B00449,Solder joint,1
+B00449,No power,1
+B00450,Solder joint,5
+B00450,Wrong part,2
+B00451,Solder joint,1
+B00451,Scratch,1
+B00451,Loose cable,1
+B00453,Solder joint,5
+B00453,Wrong part,4
+B00453,Scratch,2
+B00453,No power,2
+B00453,Loose cable,1
+B00454,Solder joint,3
+B00454,Wrong part,2
+B00454,Scratch,1
+B00454,No power,1
+B00454,Loose cable,4
+B00455,Solder joint,3
+B00455,No power,1
+B00456,Solder joint,2
+B00456,No power,1
+B00457,Solder joint,2
+B00457,No power,1
+B00458,Solder joint,1
+B00458,Loose cable,1
+B00459,Solder joint,12
+B00459,Wrong part,5
+B00459,Scratch,3
+B00459,No power,3
+B00459,Loose cable,1
+B00460,Solder joint,12
+B00460,Wrong part,2
+B00460,Scratch,4
+B00460,No power,1
+B00461,Solder joint,1
+B00461,Wrong part,2
+B00461,Scratch,1
+B00462,Solder joint,2
+B00462,Wrong part,2
+B00462,Scratch,3
+B00462,No power,1
+B00462,Loose cable,1
+B00463,Solder joint,3
+B00463,Wrong part,3
+B00463,No power,1
+B00463,Loose cable,1
+B00464,Solder joint,2
+B00464,Wrong part,3
+B00465,Solder joint,10
+B00465,Wrong part,5
+B00465,Scratch,2
+B00465,No power,1
+B00465,Loose cable,1
+B00466,Solder joint,4
+B00466,Scratch,2
+B00466,No power,2
+B00467,Solder joint,1
+B00467,Wrong part,1
+B00467,Loose cable,2
+B00468,Solder joint,2
+B00468,Scratch,1
+B00468,No power,1
+B00469,Solder joint,1
+B00469,Wrong part,1
+B00469,Loose cable,1
+B00470,Wrong part,1
+B00470,Scratch,1
+B00470,No power,2
+B00470,Loose cable,2
+B00471,Solder joint,8
+B00471,Wrong part,2
+B00471,Scratch,1
+B00471,No power,1
+B00472,Solder joint,8
+B00472,Wrong part,4
+B00472,Scratch,2
+B00472,No power,1
+B00472,Loose cable,2
+B00473,Solder joint,4
+B00473,Scratch,1
+B00473,Loose cable,1
+B00474,Solder joint,1
+B00474,Wrong part,1
+B00474,Scratch,2
+B00474,Loose cable,1
+B00475,Solder joint,1
+B00476,Solder joint,1
+B00477,Solder joint,9
+B00477,Scratch,1
+B00477,No power,1
+B00477,Loose cable,2
+B00478,Solder joint,3
+B00478,Wrong part,2
+B00478,Scratch,2
+B00478,No power,4
+B00478,Loose cable,1
+B00479,Solder joint,2
+B00479,Wrong part,1
+B00479,Loose cable,1
+B00480,Solder joint,2
+B00480,Wrong part,1
+B00480,Loose cable,1
+B00481,Solder joint,2
+B00481,Scratch,1
+B00481,No power,1
+B00482,Solder joint,2
+B00482,Wrong part,3
+B00482,Scratch,2
+B00482,Loose cable,1
+B00483,Solder joint,5
+B00483,Wrong part,5
+B00483,Scratch,1
+B00483,No power,2
+B00484,Solder joint,10
+B00484,Wrong part,3
+B00484,Scratch,5
+B00484,No power,3
+B00486,Wrong part,2
+B00486,Scratch,1
+B00486,Loose cable,2
+B00487,Solder joint,2
+B00487,Wrong part,1
+B00487,Scratch,3
+B00487,No power,1
+B00487,Loose cable,2
+B00488,Solder joint,1
+B00488,Scratch,1
+B00489,Solder joint,6
+B00489,Wrong part,1
+B00489,Scratch,5
+B00489,No power,2
+B00489,Loose cable,1
+B00490,Solder joint,7
+B00490,Wrong part,5
+B00490,Scratch,1
+B00490,No power,1
+B00490,Loose cable,1
+B00491,Solder joint,3
+B00491,Wrong part,1
+B00492,Solder joint,1
+B00492,Wrong part,1
+B00493,Solder joint,3
+B00493,No power,1
+B00494,Solder joint,2
+B00494,Wrong part,2
+B00494,Scratch,1
+B00494,No power,1
+B00495,Solder joint,10
+B00495,Scratch,2
+B00495,No power,1
+B00495,Loose cable,1
+B00496,Solder joint,8
+B00496,Wrong part,8
+B00496,Scratch,2
+B00496,No power,2
+B00496,Loose cable,1
+B00497,Solder joint,6
+B00497,Wrong part,1
+B00497,Scratch,1
+B00497,No power,2
+B00498,Solder joint,5
+B00498,No power,1
+B00498,Loose cable,1
+B00499,Scratch,1
+B00500,Solder joint,1
+B00500,Wrong part,3
+B00500,Scratch,3
+B00500,No power,1
+B00501,Solder joint,4
+B00501,Wrong part,4
+B00501,Scratch,1
+B00501,No power,2
+B00501,Loose cable,1
+B00502,Solder joint,5
+B00502,Wrong part,5
+B00502,Scratch,4
+B00502,No power,5
+B00502,Loose cable,1
+B00503,Solder joint,3
+B00503,Wrong part,1
+B00503,Scratch,4
+B00503,No power,1
+B00503,Loose cable,1
+B00504,Wrong part,1
+B00504,Scratch,1
+B00504,No power,3
+B00505,Solder joint,1
+B00506,Solder joint,3
+B00506,Scratch,1
+B00507,Solder joint,6
+B00507,Wrong part,2
+B00507,Scratch,2
+B00507,No power,5
+B00507,Loose cable,5
+B00508,Solder joint,10
+B00508,Wrong part,1
+B00508,Scratch,4
+B00508,No power,1
+B00508,Loose cable,1
+B00509,Solder joint,5
+B00509,Wrong part,2
+B00509,Scratch,1
+B00509,No power,1
+B00510,Solder joint,2
+B00510,Wrong part,1
+B00510,Scratch,2
+B00510,Loose cable,1
+B00511,Solder joint,2
+B00511,Scratch,1
+B00512,Solder joint,4
+B00512,Wrong part,3
+B00512,No power,1
+B00513,Solder joint,10
+B00513,Wrong part,4
+B00513,Scratch,3
+B00513,No power,2
+B00513,Loose cable,1
+B00514,Solder joint,11
+B00514,Wrong part,2
+B00514,Scratch,2
+B00514,No power,5
+B00515,Solder joint,2
+B00515,Wrong part,4
+B00515,Scratch,1
+B00515,No power,1
+B00515,Loose cable,1
+B00516,No power,3
+B00517,Solder joint,1
+B00518,Solder joint,3
+B00518,Wrong part,1
+B00518,Scratch,2
+B00519,Solder joint,3
+B00519,Loose cable,2
+B00520,Solder joint,4
+B00520,Wrong part,3
+B00521,Wrong part,1
+B00521,No power,1
+B00522,Solder joint,4
+B00522,Wrong part,1
+B00522,Scratch,1
+B00522,Loose cable,1
+B00524,Solder joint,2
+B00524,Scratch,2
+B00524,No power,1
+B00525,Solder joint,5
+B00525,Scratch,1
+B00525,No power,3
+B00525,Loose cable,1
+B00526,Solder joint,1
+B00526,Scratch,1
+B00526,No power,1
+B00526,Loose cable,1
+B00527,Solder joint,3
+B00527,Scratch,1
+B00528,Solder joint,4
+B00528,Scratch,2
+B00528,No power,1
+B00528,Loose cable,2
+B00529,Wrong part,2
+B00530,Solder joint,1
+B00530,Scratch,1
+B00531,Solder joint,1
+B00531,Scratch,2
+B00531,No power,1
+B00532,Solder joint,3
+B00532,Wrong part,1
+B00532,Scratch,1
+B00533,Solder joint,2
+B00533,Scratch,2
+B00533,No power,1
+B00534,Solder joint,4
+B00534,Wrong part,2
+B00535,Wrong part,2
+B00535,No power,1
+B00536,Solder joint,3
+B00536,Wrong part,1
+B00536,Scratch,2
+B00537,Solder joint,1
+B00537,Wrong part,1
+B00537,No power,1
+B00538,Solder joint,2
+B00538,Wrong part,1
+B00538,Scratch,1
+B00539,Solder joint,2
+B00539,Wrong part,1
+B00540,Solder joint,3
+B00540,Wrong part,3
+B00540,Scratch,1
+B00540,No power,1
+B00540,Loose cable,1
+B00541,Solder joint,1
+B00541,Wrong part,1
+B00541,Loose cable,1
+B00542,Solder joint,2
+B00542,No power,2
+B00543,Solder joint,2
+B00543,Scratch,2
+B00543,No power,4
+B00544,Solder joint,1
+B00544,Wrong part,1
+B00544,Scratch,1
+B00544,No power,2
+B00544,Loose cable,1
+B00545,Solder joint,6
+B00545,Wrong part,2
+B00545,No power,1
+B00546,Solder joint,2
+B00546,Wrong part,2
+B00547,Wrong part,2
+B00547,Scratch,1
+B00547,No power,2
+B00548,Solder joint,1
+B00548,Wrong part,2
+B00548,Scratch,1
+B00548,Loose cable,1
+B00549,Solder joint,3
+B00549,Scratch,1
+B00550,Solder joint,3
+B00550,Wrong part,1
+B00550,Scratch,1
+B00550,No power,2
+B00551,Solder joint,2
+B00551,Wrong part,2
+B00551,No power,1
+B00551,Loose cable,1
+B00552,Solder joint,3
+B00552,Wrong part,1
+B00552,Scratch,2
+B00552,No power,1
+B00553,Solder joint,1
+B00553,No power,1
+B00554,Wrong part,1
+B00554,No power,1
+B00555,Solder joint,6
+B00555,Wrong part,1
+B00555,Scratch,2
+B00555,Loose cable,1
+B00556,Wrong part,1
+B00556,Scratch,2
+B00556,No power,2
+B00557,Solder joint,3
+B00557,Wrong part,2
+B00558,Solder joint,3
+B00558,Scratch,1
+B00559,Solder joint,2
+B00559,Wrong part,1
+B00559,No power,1
+B00559,Loose cable,1
+B00560,Scratch,1
+B00560,No power,3
+B00561,Solder joint,3
+B00561,Wrong part,2
+B00561,Scratch,1
+B00561,No power,1
+B00561,Loose cable,1
+B00562,Solder joint,1
+B00562,No power,1
+B00563,Solder joint,1
+B00563,Loose cable,1
+B00564,Solder joint,4
+B00564,Wrong part,1
+B00565,Solder joint,1
+B00565,No power,1
+B00566,No power,1
+B00567,Solder joint,4
+B00567,Wrong part,1
+B00567,Scratch,1
+B00567,No power,1
+B00568,Wrong part,2
+B00568,Scratch,1
+B00568,Loose cable,2
+B00569,Solder joint,2
+B00569,Wrong part,3
+B00569,Scratch,2
+B00570,Solder joint,2
+B00570,Wrong part,2
+B00571,Solder joint,3
+B00571,Wrong part,1
+B00572,Solder joint,3
+B00572,Wrong part,1
+B00572,Scratch,1
+B00572,Loose cable,1
+B00573,Solder joint,6
+B00573,Wrong part,2
+B00573,Scratch,1
+B00573,No power,2
+B00573,Loose cable,1
+B00574,Solder joint,2
+B00574,No power,1
+B00575,Solder joint,3
+B00575,Wrong part,1
+B00576,Wrong part,3
+B00577,Solder joint,3
+B00577,Wrong part,1
+B00577,Scratch,2
+B00577,No power,1
+B00577,Loose cable,1
+B00578,Solder joint,1
+B00578,No power,1
+B00579,Wrong part,1
+B00579,Loose cable,1
+B00580,Solder joint,4
+B00580,Wrong part,1
+B00580,No power,1
+B00580,Loose cable,1
+B00581,Solder joint,1
+B00581,Loose cable,1
+B00582,Wrong part,3
+B00583,Solder joint,2
+B00583,Wrong part,1
+B00583,Loose cable,1
+B00584,Solder joint,1
+B00584,No power,1
+B00584,Loose cable,1
+B00585,Solder joint,1
+B00585,Wrong part,1
+B00585,Scratch,1
+B00585,No power,2
+B00586,Wrong part,1
+B00586,Scratch,3
+B00586,No power,1
+B00586,Loose cable,1
+B00587,Solder joint,1
+B00587,Loose cable,1
+B00588,Solder joint,1
+B00588,Wrong part,1
+B00588,No power,1
+B00589,Wrong part,2
+B00589,Scratch,2
+B00590,Solder joint,2
+B00590,Wrong part,1
+B00591,Solder joint,4
+B00591,Wrong part,3
+B00592,Solder joint,8
+B00592,Wrong part,1
+B00592,Scratch,2
+B00592,No power,1
+B00592,Loose cable,1
+B00593,Solder joint,3
+B00594,Solder joint,4
+B00594,Loose cable,1
+B00595,Wrong part,2
+B00595,Scratch,1
+B00595,Loose cable,1
+B00596,Solder joint,3
+B00596,Wrong part,1
+B00596,Loose cable,1
+B00597,Solder joint,4
+B00597,Scratch,2
+B00597,No power,1
+B00598,Solder joint,1
+B00598,Wrong part,2
+B00598,Scratch,1
+B00598,No power,1
+B00598,Loose cable,2
+B00599,Solder joint,2
+B00599,Wrong part,1
+B00599,Scratch,1
+B00600,Solder joint,3
+B00600,Scratch,1
+B00601,Solder joint,3
+B00601,Wrong part,3
+B00602,Solder joint,2
+B00602,Wrong part,1
+B00602,Loose cable,1
+B00603,Solder joint,3
+B00603,Wrong part,3
+B00603,Loose cable,1
+B00604,Solder joint,1
+B00604,Scratch,1
+B00604,No power,1
+B00605,Solder joint,3
+B00605,Wrong part,1
+B00605,Loose cable,1
+B00606,Solder joint,2
+B00606,No power,1
+B00606,Loose cable,3
+B00607,Solder joint,1
+B00607,Loose cable,1
+B00608,Solder joint,2
+B00608,Scratch,1
+B00608,No power,1
+B00609,Solder joint,1
+B00609,Wrong part,1
+B00609,No power,2
+B00610,Wrong part,3
+B00610,Scratch,1
+B00610,No power,1
+B00611,Solder joint,2
+B00611,No power,1
+B00612,Scratch,1
+B00612,Loose cable,1
+B00614,Solder joint,4
+B00615,Solder joint,4
+B00615,Wrong part,1
+B00615,No power,1
+B00615,Loose cable,3
+B00616,Solder joint,6
+B00616,Wrong part,1
+B00616,Scratch,1
+B00616,No power,1
+B00617,Solder joint,2
+B00617,Wrong part,3
+B00617,No power,5
+B00618,Solder joint,2
+B00619,Solder joint,4
+B00619,Scratch,2
+B00619,No power,2
+B00619,Loose cable,1
+B00620,Solder joint,1
+B00620,No power,1
+B00621,Solder joint,3
+B00621,Wrong part,1
+B00621,No power,1
+B00621,Loose cable,2
+B00622,Solder joint,5
+B00622,Wrong part,1
+B00622,Scratch,1
+B00623,Solder joint,1
+B00623,Wrong part,2
+B00623,No power,1
+B00624,Solder joint,2
+B00624,Wrong part,1
+B00624,Scratch,1
+B00624,No power,1
+B00625,Solder joint,5
+B00625,Wrong part,3
+B00625,Scratch,1
+B00625,Loose cable,1
+B00626,Solder joint,2
+B00626,Wrong part,2
+B00627,Solder joint,3
+B00627,Wrong part,1
+B00627,Scratch,1
+B00627,Loose cable,1
+B00628,Solder joint,5
+B00628,Wrong part,1
+B00628,Scratch,1
+B00628,No power,1
+B00628,Loose cable,1
+B00629,Solder joint,2
+B00629,Scratch,1
+B00630,Solder joint,3
+B00630,Wrong part,1
+B00630,Scratch,1
+B00630,Loose cable,1
+B00631,Solder joint,2
+B00631,Scratch,1
+B00632,Solder joint,4
+B00632,Wrong part,1
+B00632,Loose cable,1
+B00633,Wrong part,1
+B00633,Scratch,2
+B00634,Solder joint,3
+B00634,Wrong part,1
+B00634,Scratch,1
+B00634,No power,1
+B00634,Loose cable,1
+B00635,Solder joint,1
+B00635,Wrong part,1
+B00635,Scratch,1
+B00636,Solder joint,5
+B00636,Wrong part,3
+B00636,No power,1
+B00636,Loose cable,1
+B00637,Solder joint,3
+B00638,Solder joint,2
+B00638,Wrong part,1
+B00639,Solder joint,1
+B00639,Wrong part,1
+B00639,No power,1
+B00639,Loose cable,1
+B00640,Solder joint,2
+B00640,Scratch,1
+B00640,No power,1
+B00640,Loose cable,1
+B00641,Solder joint,2
+B00641,Wrong part,1
+B00641,Scratch,1
+B00642,Solder joint,2
+B00642,Wrong part,2
+B00642,Scratch,2
+B00643,Solder joint,2
+B00644,Solder joint,1
+B00644,Wrong part,1
+B00644,No power,1
+B00644,Loose cable,1
+B00645,Solder joint,2
+B00645,Wrong part,1
+B00645,Scratch,2
+B00646,Solder joint,2
+B00646,Wrong part,2
+B00646,Scratch,1
+B00647,Wrong part,2
+B00647,No power,1
+B00647,Loose cable,1
+B00648,Solder joint,1
+B00648,No power,1
+B00650,Solder joint,1
+B00650,No power,1
+B00651,Solder joint,2
+B00651,Scratch,2
+B00651,No power,1
+B00652,Solder joint,5
+B00652,Wrong part,2
+B00652,No power,2
+B00653,Solder joint,1
+B00653,No power,1
+B00653,Loose cable,1
+B00654,Solder joint,2
+B00654,No power,1
+B00654,Loose cable,1
+B00655,Solder joint,1
+B00655,No power,1
+B00656,Solder joint,1
+B00656,Wrong part,2
+B00656,Scratch,1
+B00657,Solder joint,1
+B00658,Solder joint,3
+B00658,Scratch,1
+B00658,No power,1
+B00659,Solder joint,2
+B00659,Wrong part,1
+B00659,Scratch,2
+B00660,Solder joint,4
+B00660,Wrong part,1
+B00660,Scratch,1
+B00660,No power,2
+B00660,Loose cable,1
+B00661,Solder joint,3
+B00661,Loose cable,1
+B00662,Wrong part,1
+B00662,Scratch,1
+B00663,Solder joint,3
+B00663,Wrong part,2
+B00663,Scratch,1
+B00663,Loose cable,2
+B00664,Solder joint,2
+B00664,Wrong part,2
+B00664,Loose cable,1
+B00665,Solder joint,2
+B00665,Wrong part,2
+B00665,Scratch,2
+B00665,No power,3
+B00665,Loose cable,1
+B00666,Solder joint,1
+B00666,Wrong part,1
+B00666,Scratch,1
+B00667,Solder joint,2
+B00667,Scratch,1
+B00667,No power,1
+B00668,Solder joint,1
+B00668,Wrong part,1
+B00669,Solder joint,4
+B00669,Scratch,1
+B00669,No power,1
+B00669,Loose cable,1
+B00670,Solder joint,5
+B00670,Wrong part,1
+B00670,Scratch,1
+B00670,Loose cable,2
+B00671,Solder joint,3
+B00672,Solder joint,1
+B00673,Solder joint,1
+B00673,Wrong part,1
+B00673,Scratch,1
+B00674,Solder joint,1
+B00674,Wrong part,1
+B00674,Scratch,1
+B00675,Solder joint,2
+B00675,Wrong part,2
+B00675,Scratch,1
+B00675,Loose cable,1
+B00676,Solder joint,3
+B00676,No power,1
+B00677,Solder joint,3
+B00677,Wrong part,1
+B00677,Scratch,2
+B00678,Solder joint,2
+B00678,No power,1
+B00679,Solder joint,1
+B00680,Solder joint,1
+B00680,Wrong part,1
+B00680,Loose cable,1
+B00681,Solder joint,4
+B00681,Wrong part,1
+B00681,Scratch,4
+B00681,No power,1
+B00681,Loose cable,1
+B00682,Solder joint,1
+B00682,Scratch,1
+B00682,Loose cable,1
+B00683,Solder joint,2
+B00683,Wrong part,1
+B00683,Scratch,1
+B00684,Solder joint,3
+B00684,Scratch,1
+B00684,Loose cable,1
+B00685,Solder joint,2
+B00685,Wrong part,2
+B00685,No power,1
+B00686,Solder joint,2
+B00686,Scratch,2
+B00687,Solder joint,2
+B00687,Wrong part,2
+B00687,Scratch,2
+B00687,No power,1
+B00688,Solder joint,1
+B00688,Scratch,2
+B00689,Solder joint,2
+B00689,Scratch,1
+B00689,Loose cable,2
+B00690,Solder joint,3
+B00690,Wrong part,2
+B00690,Scratch,3
+B00691,Solder joint,1
+B00691,Scratch,1
+B00691,No power,1
+B00692,Solder joint,2
+B00692,No power,1
+B00693,Solder joint,5
+B00693,Scratch,1
+B00693,No power,2
+B00693,Loose cable,1
+B00694,Wrong part,1
+B00694,Scratch,2
+B00695,Solder joint,6
+B00695,Wrong part,1
+B00695,Scratch,2
+B00695,No power,1
+B00696,Solder joint,4
+B00696,No power,1
+B00697,Solder joint,1
+B00697,Scratch,1
+B00698,Solder joint,2
+B00698,Scratch,1
+B00698,No power,1
+B00699,Solder joint,1
+B00699,Scratch,2
+B00699,No power,3
+B00700,Scratch,3
+B00701,Solder joint,2
+B00701,Wrong part,1
+B00701,Loose cable,1
+B00702,Solder joint,6
+B00702,Wrong part,1
+B00702,Scratch,1
+B00702,No power,1
+B00702,Loose cable,1
+B00703,Wrong part,1
+B00704,Solder joint,2
+B00704,Wrong part,1
+B00704,Scratch,4
+B00705,Solder joint,2
+B00705,Scratch,2
+B00706,Solder joint,3
+B00706,No power,1
+B00707,Solder joint,1
+B00707,Wrong part,2
+B00707,Scratch,1
+B00708,Wrong part,1
+B00708,Scratch,1
+B00708,No power,1
+B00709,Solder joint,1
+B00709,Wrong part,3
+B00709,Scratch,2
+B00709,No power,1
+B00710,Solder joint,1
+B00710,Loose cable,2
+B00711,Solder joint,3
+B00711,Scratch,1
+B00711,No power,2
+B00712,Solder joint,4
+B00712,Wrong part,2
+B00712,Scratch,3
+B00713,Solder joint,3
+B00713,No power,1
+B00714,Solder joint,1
+B00714,Wrong part,1
+B00714,Scratch,2
+B00714,No power,1
+B00714,Loose cable,1
+B00715,Solder joint,1
+B00715,Loose cable,1
+B00716,Solder joint,3
+B00716,Wrong part,1
+B00717,Solder joint,1
+B00717,Wrong part,2
+B00717,Scratch,1
+B00717,No power,2
+B00717,Loose cable,1
+B00718,Solder joint,5
+B00718,Wrong part,3
+B00718,Loose cable,1
+B00719,Solder joint,1
+B00719,Scratch,3
+B00720,Solder joint,3
+B00720,No power,1
+B00721,Solder joint,2
+B00721,Wrong part,1
+B00721,Loose cable,1
+B00722,Wrong part,2
+B00722,Scratch,1
+B00722,Loose cable,1
+B00723,Solder joint,2
+B00723,Wrong part,1
+B00723,Scratch,1
+B00723,No power,1
+B00724,Solder joint,1
+B00724,Wrong part,1
+B00724,Scratch,1
+B00724,Loose cable,1
+B00725,Solder joint,2
+B00725,Wrong part,2
+B00726,Solder joint,2
+B00726,Wrong part,2
+B00726,No power,2
+B00727,Solder joint,1
+B00727,Wrong part,2
+B00727,No power,1
+B00728,Solder joint,1
+B00728,Scratch,2
+B00728,No power,2
+B00729,Solder joint,3
+B00729,Wrong part,1
+B00729,Scratch,1
+B00729,No power,1
+B00730,Solder joint,3
+B00730,Scratch,1
+B00731,Solder joint,1
+B00731,Wrong part,1
+B00732,Solder joint,5
+B00732,Scratch,1
+B00733,Solder joint,2
+B00733,Wrong part,1
+B00733,Scratch,1
+B00734,Solder joint,3
+B00734,Wrong part,2
+B00734,Scratch,1
+B00735,Scratch,1
+B00735,No power,1
+B00736,Solder joint,1
+B00736,Wrong part,4
+B00736,Loose cable,1
+B00737,Solder joint,1
+B00737,Loose cable,2
+B00738,Solder joint,4
+B00738,Scratch,2
+B00739,Loose cable,1
+B00740,Wrong part,3
+B00740,Scratch,1
+B00741,Solder joint,3
+B00741,Wrong part,1
+B00741,Scratch,1
+B00741,No power,2
+B00742,Solder joint,2
+B00742,Scratch,1
+B00742,Loose cable,1
+B00743,Solder joint,3
+B00743,Scratch,1
+B00743,No power,1
+B00744,Solder joint,5
+B00744,Wrong part,1
+B00744,Scratch,1
+B00745,Solder joint,2
+B00745,Wrong part,1
+B00745,Scratch,1
+B00745,No power,1
+B00746,Solder joint,1
+B00746,Wrong part,1
+B00746,Loose cable,2
+B00747,Solder joint,2
+B00747,Scratch,1
+B00747,No power,1
+B00748,Solder joint,2
+B00748,Wrong part,1
+B00748,Loose cable,1
+B00749,Solder joint,3
+B00749,No power,1
+B00750,Scratch,1
+B00751,Solder joint,1
+B00751,Wrong part,1
+B00751,Scratch,1
+B00751,No power,1
+B00752,Solder joint,2
+B00752,Scratch,2
+B00753,Solder joint,4
+B00753,No power,1
+B00754,Solder joint,4
+B00754,Wrong part,1
+B00754,No power,1
+B00755,Solder joint,1
+B00755,Scratch,2
+B00756,Solder joint,4
+B00756,Scratch,1
+B00757,Solder joint,2
+B00757,Scratch,1
+B00758,Solder joint,1
+B00758,Loose cable,1
+B00759,Solder joint,2
+B00759,Wrong part,2
+B00759,No power,3
+B00760,Solder joint,2
+B00760,Scratch,1
+B00760,No power,2
+B00761,Solder joint,1
+B00761,Scratch,1
+B00762,Solder joint,2
+B00762,Wrong part,1
+B00762,Scratch,2
+B00762,No power,2
+B00763,Solder joint,1
+B00763,Wrong part,1
+B00764,Solder joint,3
+B00764,Wrong part,1
+B00764,Loose cable,1
+B00765,Solder joint,3
+B00765,No power,1
+B00765,Loose cable,1
+B00766,Solder joint,7
+B00766,Wrong part,2
+B00766,Loose cable,1
+B00767,Solder joint,2
+B00767,No power,1
+B00767,Loose cable,1
+B00768,Solder joint,4
+B00768,Loose cable,1
+B00769,Solder joint,3
+B00769,Wrong part,1
+B00769,Scratch,1
+B00770,Solder joint,3
+B00770,Wrong part,2
+B00770,No power,1
+B00770,Loose cable,1
+B00771,Wrong part,1
+B00771,Loose cable,1
+B00772,Solder joint,4
+B00772,Wrong part,1
+B00772,Scratch,1
+B00772,No power,1
+B00773,Solder joint,3
+B00773,Wrong part,2
+B00773,Scratch,1
+B00774,Solder joint,2
+B00774,Wrong part,2
+B00774,Scratch,1
